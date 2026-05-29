@@ -1,6 +1,6 @@
 # Sudhanshu Jha
 
-# Hi there, I'm an Engineering Project Manager & Data Architect! 👋
+# Hi there, I'm an Senior Software Engineer & Data Architect! 👋
 
 I specialize in building and managing global business intelligence, robust data warehousing, and high-scale, ultra-reliable infrastructure. From designing real-time streaming pipelines to orchestrating containerized workloads, I bridge the gap between complex engineering execution and strategic technical leadership.
 
