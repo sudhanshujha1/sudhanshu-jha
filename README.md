@@ -1,4 +1,4 @@
-# sudhanshu-jha
+# Sudhanshu Jha
 
 # Hi there, I'm an Engineering Project Manager & Data Architect! 👋
 
